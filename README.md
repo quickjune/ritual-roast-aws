@@ -4,8 +4,6 @@ A recipe contest web app for Ritual Roast, a fictional UK coffee-shop chain, bui
 
 📖 **Full write-up:** [Ritual Roast: I Built the Same App on AWS Three Times](https://medium.com/@pawararjun0802/ritual-roast-i-built-the-same-app-on-aws-three-times-a6b8dedfd389)
 
-> Source code upload is in progress.
-
 ## What the app does
 
 - Visitors submit a snack, dessert or beverage recipe through a simple form.
